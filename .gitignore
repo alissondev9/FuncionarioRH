@@ -1,0 +1,48 @@
+## Build results
+bin/
+obj/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
+
+## DotNet
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+## Publish
+publish/
+*.publishsettings
+
+## NuGet
+*.nupkg
+.nuget/
+packages/
+
+## Entity Framework
+Migrations/*.Designer.cs
+Migrations/*.csproj
+
+## App settings (segredos)
+appsettings.Development.json
+appsettings.Production.json
+
+## Azure
+.azure/
+*.azurepubxml
+
+## OS
+.DS_Store
+Thumbs.db
